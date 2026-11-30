@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-label="Mochi 分层架构：ui 调用 MochiViewModel，向下依赖 domain 与 data，data 落到 Room">
+  <title>Mochi 分层架构</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B3AB9C"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="500" rx="20" fill="#F6F4EE"/>
+  <rect x="0.5" y="0.5" width="1279" height="499" rx="20" fill="none" stroke="#E6E1D7"/>
+
+  <g font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+
+    <!-- ui -->
+    <rect x="180" y="44" width="920" height="84" rx="16" fill="#FFFDF9" stroke="#E6E1D7"/>
+    <text x="212" y="80" font-size="18" fill="#2B4C3F">ui/</text>
+    <text x="256" y="80" font-size="15" fill="#4A4742">Compose 页面 · 主题 · 组件</text>
+    <text x="212" y="104" font-size="13" fill="#9A948A">首页 · 账单 · 记账 · 统计 · 资产 · 管理 · 深色主题</text>
+
+    <!-- 箭头 -->
+    <path d="M640,128 L640,164" stroke="#B3AB9C" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+    <!-- viewmodel -->
+    <rect x="430" y="170" width="420" height="64" rx="14" fill="#2B4C3F"/>
+    <text x="462" y="198" font-size="16" fill="#F6F4EE">MochiViewModel</text>
+    <text x="462" y="218" font-size="12.5" fill="#A5C2B2">状态 · 路由 · 事务编排</text>
+
+    <!-- 分叉 -->
+    <path d="M640,234 L640,252 L400,252 L400,266" stroke="#B3AB9C" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M640,234 L640,252 L880,252 L880,266" stroke="#B3AB9C" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+    <!-- domain -->
+    <rect x="180" y="270" width="440" height="88" rx="16" fill="#FFFDF9" stroke="#E6E1D7"/>
+    <text x="212" y="306" font-size="18" fill="#2B4C3F">domain/</text>
+    <text x="300" y="306" font-size="15" fill="#4A4742">记账的规则</text>
+    <text x="212" y="330" font-size="13" fill="#9A948A">金额 · 账户方向 · 统计引擎 · 账期 · 速记解析</text>
+
+    <!-- data -->
+    <rect x="660" y="270" width="440" height="88" rx="16" fill="#FFFDF9" stroke="#E6E1D7"/>
+    <text x="692" y="306" font-size="18" fill="#2B4C3F">data/</text>
+    <text x="756" y="306" font-size="15" fill="#4A4742">存取与搬运</text>
+    <text x="692" y="330" font-size="13" fill="#9A948A">Repository · 导入解析 · 备份 · CSV</text>
+
+    <!-- 向下 -->
+    <path d="M400,358 L400,392" stroke="#B3AB9C" stroke-width="1.5" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+    <path d="M880,358 L880,392" stroke="#B3AB9C" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+    <!-- 测试 -->
+    <rect x="180" y="398" width="440" height="72" rx="16" fill="#FFFFFF" fill-opacity="0.5" stroke="#D9D3C6" stroke-dasharray="6 5"/>
+    <text x="212" y="428" font-size="14" fill="#4A4742">29 个测试类 · 215 个用例</text>
+    <text x="212" y="450" font-size="12.5" fill="#9A948A">domain 是纯函数，不碰 Android 就能验证口径</text>
+
+    <!-- 存储 -->
+    <rect x="660" y="398" width="440" height="72" rx="16" fill="#FFFFFF" fill-opacity="0.5" stroke="#D9D3C6"/>
+    <text x="692" y="428" font-size="14" fill="#4A4742">Room · SQLite</text>
+    <text x="692" y="450" font-size="12.5" fill="#9A948A">schema v6，v1→v6 全量迁移有测试</text>
+
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # 开发指南
 
+> 相关：[架构说明](ARCHITECTURE.md) · [功能清单](FEATURES.md) · [文档索引](README.md)
+
 ## 环境与运行
 
 1. 安装 JDK 17，并通过 `JAVA_HOME` 或 Android Studio 的 Gradle JDK 设置选择它。
