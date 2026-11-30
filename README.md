@@ -19,28 +19,17 @@
 
 ## 界面
 
-<p align="center">
-  <img src="docs/screenshots/light/01-home.png" width="232" alt="首页：月度支出、收入与结余、最近流水">
-  <img src="docs/screenshots/light/02-statistics.png" width="232" alt="统计：范围与分析视图分离、每日趋势">
-  <img src="docs/screenshots/light/03-entry.png" width="232" alt="记一笔：整数分键盘、分类网格">
-</p>
+<p align="center"><img src="docs/screenshots/light/01-home.png" width="212" alt="首页：月度支出、收入与结余、最近流水"><img src="docs/screenshots/light/02-statistics.png" width="212" alt="统计：范围与分析视图分离、每日趋势"><img src="docs/screenshots/light/03-entry.png" width="212" alt="记一笔：整数分键盘、分类网格"></p>
 <p align="center">
   <sub>首页 · 统计 · 记一笔</sub>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/light/04-assets.png" width="232" alt="资产：净资产、资产负债分组">
-  <img src="docs/screenshots/light/05-bills.png" width="232" alt="全部账单：按日分组、筛选与汇总">
-  <img src="docs/screenshots/light/06-profile.png" width="232" alt="我的：账本统计、财务工具、数据与设置">
-</p>
+<p align="center"><img src="docs/screenshots/light/04-assets.png" width="212" alt="资产：净资产、资产负债分组"><img src="docs/screenshots/light/05-bills.png" width="212" alt="全部账单：按日分组、筛选与汇总"><img src="docs/screenshots/light/06-profile.png" width="212" alt="我的：账本统计、财务工具、数据与设置"></p>
 <p align="center">
   <sub>资产 · 全部账单 · 我的</sub>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/dark/01-assets.png" width="232" alt="深色主题：资产页">
-  <img src="docs/screenshots/dark/02-manage.png" width="232" alt="深色主题：数据与设置">
-</p>
+<p align="center"><img src="docs/screenshots/dark/01-assets.png" width="212" alt="深色主题：资产页"><img src="docs/screenshots/dark/02-manage.png" width="212" alt="深色主题：数据与设置"></p>
 <p align="center">
   <sub>深色主题：暖纸换成墨底，松墨提亮成苔绿，不靠纯黑硬撑对比度</sub>
 </p>
@@ -51,12 +40,12 @@
 
 市面上的记账 App 大多"记得上"，但记完之后账对不上：导入一笔账单顺手改了余额、报销到账被算成收入、退款冲掉的是这个月的预算。Mochi 把力气花在**口径**上。
 
-| 原则 | 具体做法 |
+| 规则 | 具体做法 |
 | :--- | :--- |
-| **统计只读流水** | 转账、借贷本金、报销到账、退款都不计入普通收支；趋势、分类、商户的合计必须等于明细合计，有断言守着 |
-| **导入不碰资产** | 微信/支付宝账单只写账本、批次与逐行审计记录；账户余额由独立的资金流水维护，导入后余额必然不变 |
-| **金额只有整数分** | 全链路 `Long` 存分，显示才转元；统计不做浮点累加，不存在"差一分"的漂移 |
-| **备份先校验再落盘** | 恢复前完整校验结构、版本与校验和，通过才在事务里替换，失败回滚并保留旧账本 |
+| **流水** | **统计只读流水。** 转账、借贷本金、报销到账、退款都不计入普通收支；趋势、分类、商户的合计必须等于明细合计，由断言守着 |
+| **导入** | **导入不碰资产。** 微信 / 支付宝账单只写账本、批次与逐行审计记录；余额由独立的资金流水维护，导入后必然不变 |
+| **金额** | **只有整数分。** 全链路 `Long` 存分，显示才转元；统计不做浮点累加，不存在"差一分"的漂移 |
+| **备份** | **先校验再落盘。** 恢复前完整校验结构、版本与校验和，通过才在事务里替换，失败回滚并保留旧账本 |
 
 ## 功能
 
