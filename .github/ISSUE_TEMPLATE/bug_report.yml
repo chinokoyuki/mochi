@@ -1,0 +1,56 @@
+name: 问题报告
+description: 记录一个缺陷，请尽量给出可复现的步骤
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        记账类问题的关键是**口径**，请务必写清期望值与实际值。
+        不要在 issue 里贴完整账单、备份文件或含有个人消费信息的截图，请先脱敏。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 实际表现，越具体越好
+      placeholder: "例：导入 8 行账单后，现金账户余额从 0 变成 -45.90"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望是什么
+      placeholder: "例：导入只记账单，账户余额应保持 0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开「我的 → 导入账单」
+        2. 选择 …
+        3. 确认导入
+        4. 查看「资产」
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本
+      placeholder: "例：3.0.0 debug"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备与系统
+      placeholder: "例：小米 23127PN0CC / Android 16 / 字体缩放 100%"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图（脱敏）、日志、相关数据量
+    validations:
+      required: false

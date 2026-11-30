@@ -1,0 +1,36 @@
+name: 功能建议
+description: 提一个新能力或交互改进的建议
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这个项目会为了口径正确而拒绝功能。提建议时如果能说明"它怎么不破坏现有财务不变量"，采纳概率会高很多。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决的问题
+      description: 描述场景，不要直接给方案
+      placeholder: "例：每月房租在 1 号记账，但发薪在 10 号，月初看结余总是负的"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望的方案
+    validations:
+      required: true
+  - type: textarea
+    id: invariants
+    attributes:
+      label: 对财务口径的影响
+      description: 会不会影响余额、统计、导入隔离或备份结构？
+      placeholder: "例：只影响展示层，不写新的资金流水"
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案
+    validations:
+      required: false
