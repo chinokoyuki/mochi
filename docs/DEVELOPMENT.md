@@ -26,3 +26,7 @@
 | `docs` | 开发、使用说明与模拟数据截图 |
 
 默认测试使用代码里的模拟数据。依赖外部账单或未随仓库提供的表格样本的用例，在样本缺失时跳过。带真实账单的测试仅供本机验证，提交前清理样本与输出。
+
+## 第三方字体
+
+`mochi_serif.otf` 为 Noto Serif CJK SC 字体子集。许可证随 APK 打包，也可在仓库中查看 [SIL OFL 1.1](../app/src/main/assets/licenses/NotoSerifCJK-OFL.txt)。
