@@ -1,5 +1,7 @@
 # 架构说明
 
+![Mochi 分层图：Compose 通过 ViewModel 使用账务规则与 Room 数据层](assets/architecture.svg)
+
 数据怎么存、钱怎么算、写入走哪条路。改动数据层之前请先读完这篇。
 
 ## 1. 分层
