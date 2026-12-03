@@ -1,0 +1,56 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag name (optional when running manually)'
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build & Publish Release Assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Verify Unit Tests & Build Debug Preview APK
+        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug --no-daemon
+
+      - name: Prepare Release Artifacts & Checksums
+        shell: bash
+        run: |
+          mkdir -p release-dist
+          TAG_NAME="${GITHUB_REF_NAME}"
+          VERSION_LABEL="${TAG_NAME#v}"
+          APK_NAME="Mochi-${TAG_NAME}-debug.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "release-dist/${APK_NAME}"
+          (cd release-dist && sha256sum "${APK_NAME}" > SHA256SUMS.txt)
+          echo "IS_PRERELEASE=$([[ "${TAG_NAME}" == *-* ]] && echo true || echo false)" >> "$GITHUB_ENV"
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release-dist/*.apk
+            release-dist/SHA256SUMS.txt
+          prerelease: ${{ env.IS_PRERELEASE }}
+          generate_release_notes: true

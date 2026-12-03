@@ -9,6 +9,7 @@ import java.io.File
 import java.util.Properties
 
 val robolectricJarDir: File = rootProject.layout.projectDirectory.dir(".robolectric").asFile
+val useChinaMirrors = providers.gradleProperty("useChinaMirrors").orNull?.toBoolean() == true
 // 发布签名只从本机 keystore.properties 读取；文件不入仓库。
 val keystorePropertiesFile = rootProject.file("keystore.properties")
 val keystoreProperties = Properties().apply {
@@ -79,8 +80,14 @@ android {
         unitTests {
             isIncludeAndroidResources = true
             all {
-                it.systemProperty("robolectric.dependency.dir", robolectricJarDir.absolutePath)
-                it.systemProperty("robolectric.dependency.repo.url", "https://maven.aliyun.com/repository/central")
+                val hasOfflineJars = robolectricJarDir.isDirectory &&
+                    robolectricJarDir.listFiles()?.any { jar -> jar.extension == "jar" } == true
+                if (hasOfflineJars) {
+                    it.systemProperty("robolectric.dependency.dir", robolectricJarDir.absolutePath)
+                }
+                if (useChinaMirrors) {
+                    it.systemProperty("robolectric.dependency.repo.url", "https://maven.aliyun.com/repository/central")
+                }
             }
         }
     }
