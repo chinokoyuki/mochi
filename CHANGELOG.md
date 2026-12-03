@@ -4,6 +4,11 @@
 
 ## [未发布]
 
+### 仓库与工程
+
+- 接入 GitHub Actions Android CI、Tag 自动发版流水线与 Dependabot 依赖监控。
+- 升级中英双语仓库主页（`README.md` / `README.en.md`），支持浅色/深色自适应视觉封面、架构图与设计令牌展示，并补充 `CODE_OF_CONDUCT.md` 与 `docs/assets/social-preview.png`。
+
 ### 计划
 
 - 截图 OCR 与离线语音转写接入速记流程。
