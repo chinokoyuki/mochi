@@ -76,6 +76,11 @@ android {
         resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" }
     }
 
+    lint {
+        // Compose 1.7 Lint false positive when assigning `value = withContext(...)` inside produceState
+        disable += "ProduceStateDoesNotAssignValue"
+    }
+
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
