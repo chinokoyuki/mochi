@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="204" viewBox="0 0 1280 204" role="img" aria-label="Mochi 深夜深墨配色：深墨、夜卡、暖白、浅松、柔珊瑚、麦金">
+  <title>Mochi 深夜深墨配色</title>
+  <rect width="1280" height="204" rx="20" fill="#1A1917"/>
+  <rect x="0.5" y="0.5" width="1279" height="203" rx="20" fill="none" stroke="#35332E"/>
+
+  <g font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="47" y="34" font-size="12" letter-spacing="2" fill="#979187">DEEP INK PALETTE · 深夜深墨令牌</text>
+
+    <g>
+      <rect x="47" y="50" width="176" height="86" rx="14" fill="#1A1917" stroke="#3E3B35"/>
+      <text x="47" y="160" font-size="15" font-weight="600" fill="#F2EFE9">深墨 Paper</text>
+      <text x="47" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#1A1917</text>
+    </g>
+    <g>
+      <rect x="249" y="50" width="176" height="86" rx="14" fill="#242320" stroke="#3E3B35"/>
+      <text x="249" y="160" font-size="15" font-weight="600" fill="#F2EFE9">夜卡 Card</text>
+      <text x="249" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#242320</text>
+    </g>
+    <g>
+      <rect x="451" y="50" width="176" height="86" rx="14" fill="#F2EFE9"/>
+      <text x="451" y="160" font-size="15" font-weight="600" fill="#F2EFE9">暖白 Ink</text>
+      <text x="451" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#F2EFE9</text>
+    </g>
+    <g>
+      <rect x="653" y="50" width="176" height="86" rx="14" fill="#A5C2B2"/>
+      <text x="653" y="160" font-size="15" font-weight="600" fill="#F2EFE9">浅松 Pine</text>
+      <text x="653" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#A5C2B2</text>
+    </g>
+    <g>
+      <rect x="855" y="50" width="176" height="86" rx="14" fill="#DC7B5A"/>
+      <text x="855" y="160" font-size="15" font-weight="600" fill="#F2EFE9">柔珊瑚 Coral</text>
+      <text x="855" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#DC7B5A</text>
+    </g>
+    <g>
+      <rect x="1057" y="50" width="176" height="86" rx="14" fill="#D9B26C"/>
+      <text x="1057" y="160" font-size="15" font-weight="600" fill="#F2EFE9">麦金 Gold</text>
+      <text x="1057" y="182" font-size="12.5" fill="#979187" font-family="ui-monospace, Consolas, Menlo, monospace">#D9B26C</text>
+    </g>
+  </g>
+</svg>

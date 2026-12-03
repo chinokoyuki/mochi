@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-label="Mochi 分层架构（深色模式）：ui 调用 MochiViewModel，向下依赖纯 Kotlin domain 与 Room data 层">
+  <title>Mochi 分层架构（深色模式）</title>
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6F7A72"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="500" rx="20" fill="#1A1917"/>
+  <rect x="0.5" y="0.5" width="1279" height="499" rx="20" fill="none" stroke="#35332E"/>
+
+  <g font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <!-- ui -->
+    <rect x="180" y="44" width="920" height="84" rx="16" fill="#242320" stroke="#35332E"/>
+    <text x="212" y="80" font-size="18" font-weight="600" fill="#A5C2B2">ui/</text>
+    <text x="256" y="80" font-size="15" fill="#F2EFE9">Compose 页面 · 双主题令牌 · 通用组件</text>
+    <text x="212" y="104" font-size="13" fill="#979187">首页 · 账单 · 记账 · 统计 · 资产 · 管理 · 速记与快捷方式</text>
+
+    <!-- 箭头 -->
+    <path d="M640,128 L640,164" stroke="#6F7A72" stroke-width="1.5" fill="none" marker-end="url(#arrow-dark)"/>
+
+    <!-- viewmodel -->
+    <rect x="430" y="170" width="420" height="64" rx="14" fill="#2E3832" stroke="#4D6658"/>
+    <text x="462" y="198" font-size="16" font-weight="600" fill="#F2EFE9">MochiViewModel</text>
+    <text x="462" y="218" font-size="12.5" fill="#A5C2B2">单向状态 · 路由编排 · 事务边界</text>
+
+    <!-- 分叉 -->
+    <path d="M640,234 L640,252 L400,252 L400,266" stroke="#6F7A72" stroke-width="1.5" fill="none" marker-end="url(#arrow-dark)"/>
+    <path d="M640,234 L640,252 L880,252 L880,266" stroke="#6F7A72" stroke-width="1.5" fill="none" marker-end="url(#arrow-dark)"/>
+
+    <!-- domain -->
+    <rect x="180" y="270" width="440" height="88" rx="16" fill="#242320" stroke="#35332E"/>
+    <text x="212" y="306" font-size="18" font-weight="600" fill="#A5C2B2">domain/</text>
+    <text x="300" y="306" font-size="15" fill="#F2EFE9">纯 Kotlin 记账规则</text>
+    <text x="212" y="330" font-size="13" fill="#979187">整数分 · 账户方向 · 统计引擎 · 账期 · 速记解析</text>
+
+    <!-- data -->
+    <rect x="660" y="270" width="440" height="88" rx="16" fill="#242320" stroke="#35332E"/>
+    <text x="692" y="306" font-size="18" font-weight="600" fill="#A5C2B2">data/</text>
+    <text x="756" y="306" font-size="15" fill="#F2EFE9">事务持久化与导入备份</text>
+    <text x="692" y="330" font-size="13" fill="#979187">Repository · CSV/XLSX 导入 · AES-GCM 备份 · 体检</text>
+
+    <!-- 向下 -->
+    <path d="M400,358 L400,392" stroke="#6F7A72" stroke-width="1.5" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow-dark)"/>
+    <path d="M880,358 L880,392" stroke="#6F7A72" stroke-width="1.5" fill="none" marker-end="url(#arrow-dark)"/>
+
+    <!-- 测试 -->
+    <rect x="180" y="398" width="440" height="72" rx="16" fill="#1F1E1B" stroke="#35332E" stroke-dasharray="6 5"/>
+    <text x="212" y="428" font-size="14" fill="#C9C4BC">29 个测试类 · 215 个用例</text>
+    <text x="212" y="450" font-size="12.5" fill="#979187">domain 零 Android 依赖，纯 JVM 快速锁死账务口径</text>
+
+    <!-- 存储 -->
+    <rect x="660" y="398" width="440" height="72" rx="16" fill="#1F1E1B" stroke="#35332E"/>
+    <text x="692" y="428" font-size="14" fill="#C9C4BC">Room · SQLite（零网络权限）</text>
+    <text x="692" y="450" font-size="12.5" fill="#979187">schema v6，显式 Migration 覆盖 v1→v6 全量迁移</text>
+  </g>
+</svg>

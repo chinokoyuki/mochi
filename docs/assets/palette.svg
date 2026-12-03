@@ -1,38 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-label="Mochi 配色：暖纸、墨、松墨、苔绿、柔珊瑚、麦金">
-  <title>Mochi 配色</title>
-  <rect width="1280" height="190" rx="20" fill="#F6F4EE"/>
-  <rect x="0.5" y="0.5" width="1279" height="189" rx="20" fill="none" stroke="#E6E1D7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="204" viewBox="0 0 1280 204" role="img" aria-label="Mochi 柔光暖纸配色：暖纸、墨、松墨、苔绿、柔珊瑚、麦金">
+  <title>Mochi 柔光暖纸配色</title>
+  <rect width="1280" height="204" rx="20" fill="#F6F4EE"/>
+  <rect x="0.5" y="0.5" width="1279" height="203" rx="20" fill="none" stroke="#E6E1D7"/>
 
   <g font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="47" y="34" font-size="12" letter-spacing="2" fill="#767168">WARM PAPER PALETTE · 柔光暖纸令牌</text>
+
     <g>
-      <rect x="47" y="26" width="176" height="92" rx="14" fill="#F6F4EE" stroke="#DDD7C9"/>
-      <text x="47" y="146" font-size="16" fill="#1F1E1C">暖纸</text>
-      <text x="47" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#F6F4EE</text>
+      <rect x="47" y="50" width="176" height="86" rx="14" fill="#F6F4EE" stroke="#D9D3C6"/>
+      <text x="47" y="160" font-size="15" font-weight="600" fill="#1F1E1C">暖纸 Paper</text>
+      <text x="47" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#F6F4EE</text>
     </g>
     <g>
-      <rect x="249" y="26" width="176" height="92" rx="14" fill="#1F1E1C"/>
-      <text x="249" y="146" font-size="16" fill="#1F1E1C">墨</text>
-      <text x="249" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#1F1E1C</text>
+      <rect x="249" y="50" width="176" height="86" rx="14" fill="#1F1E1C"/>
+      <text x="249" y="160" font-size="15" font-weight="600" fill="#1F1E1C">墨 Ink</text>
+      <text x="249" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#1F1E1C</text>
     </g>
     <g>
-      <rect x="451" y="26" width="176" height="92" rx="14" fill="#2B4C3F"/>
-      <text x="451" y="146" font-size="16" fill="#1F1E1C">松墨</text>
-      <text x="451" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#2B4C3F</text>
+      <rect x="451" y="50" width="176" height="86" rx="14" fill="#2B4C3F"/>
+      <text x="451" y="160" font-size="15" font-weight="600" fill="#1F1E1C">松墨 Pine</text>
+      <text x="451" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#2B4C3F</text>
     </g>
     <g>
-      <rect x="653" y="26" width="176" height="92" rx="14" fill="#4A7359"/>
-      <text x="653" y="146" font-size="16" fill="#1F1E1C">苔绿</text>
-      <text x="653" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#4A7359</text>
+      <rect x="653" y="50" width="176" height="86" rx="14" fill="#4A7359"/>
+      <text x="653" y="160" font-size="15" font-weight="600" fill="#1F1E1C">苔绿 Sage</text>
+      <text x="653" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#4A7359</text>
     </g>
     <g>
-      <rect x="855" y="26" width="176" height="92" rx="14" fill="#C96442"/>
-      <text x="855" y="146" font-size="16" fill="#1F1E1C">柔珊瑚</text>
-      <text x="855" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#C96442</text>
+      <rect x="855" y="50" width="176" height="86" rx="14" fill="#C96442"/>
+      <text x="855" y="160" font-size="15" font-weight="600" fill="#1F1E1C">柔珊瑚 Coral</text>
+      <text x="855" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#C96442</text>
     </g>
     <g>
-      <rect x="1057" y="26" width="176" height="92" rx="14" fill="#C99D52"/>
-      <text x="1057" y="146" font-size="16" fill="#1F1E1C">麦金</text>
-      <text x="1057" y="168" font-size="13" fill="#8B8578" font-family="Consolas, Menlo, monospace">#C99D52</text>
+      <rect x="1057" y="50" width="176" height="86" rx="14" fill="#C99D52"/>
+      <text x="1057" y="160" font-size="15" font-weight="600" fill="#1F1E1C">麦金 Gold</text>
+      <text x="1057" y="182" font-size="12.5" fill="#767168" font-family="ui-monospace, Consolas, Menlo, monospace">#C99D52</text>
     </g>
   </g>
 </svg>
