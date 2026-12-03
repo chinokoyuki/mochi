@@ -4,7 +4,7 @@ Mochi 是一款**离线**记账应用：`AndroidManifest.xml` 里没有 `INTERNE
 
 ## 报告问题
 
-- 请使用 GitHub 的 [私密漏洞报告](https://github.com/zerolyx/mochi-android/security/advisories/new)。
+- 请使用 GitHub 的 [私密漏洞报告](https://github.com/zerolyx/mochi/security/advisories/new)。
 - 不要在公开 issue、PR 或讨论区贴出真实账单、备份文件、密钥或设备日志中的个人数据。
 - 收到报告后我会先复现并确认影响范围，再决定修复与披露节奏；确认修复前请不要公开细节。
 

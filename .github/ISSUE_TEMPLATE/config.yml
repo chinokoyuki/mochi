@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 安全漏洞（私密报告）
-    url: https://github.com/zerolyx/mochi-android/security/advisories/new
+    url: https://github.com/zerolyx/mochi/security/advisories/new
     about: 请走私密报告，不要在公开 issue 里披露细节或贴真实账本
   - name: 文档与口径说明
-    url: https://github.com/zerolyx/mochi-android/blob/main/docs/README.md
+    url: https://github.com/zerolyx/mochi/blob/main/docs/README.md
     about: 提问前可先查阅安装、使用、功能边界与架构口径文档

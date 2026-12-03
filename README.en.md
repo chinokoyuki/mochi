@@ -12,8 +12,8 @@
 
 <br/>
 
-[![Android CI](https://img.shields.io/github/actions/workflow/status/zerolyx/mochi-android/ci.yml?branch=main&style=flat-square&label=CI&color=2B4C3F&labelColor=F0EDE5)](https://github.com/zerolyx/mochi-android/actions/workflows/ci.yml)
-[![Preview Release](https://img.shields.io/github/v/release/zerolyx/mochi-android?include_prereleases&style=flat-square&label=Release&color=4A7359&labelColor=F0EDE5)](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview)
+[![Android CI](https://img.shields.io/github/actions/workflow/status/zerolyx/mochi/ci.yml?branch=main&style=flat-square&label=CI&color=2B4C3F&labelColor=F0EDE5)](https://github.com/zerolyx/mochi/actions/workflows/ci.yml)
+[![Preview Release](https://img.shields.io/github/v/release/zerolyx/mochi?include_prereleases&style=flat-square&label=Release&color=4A7359&labelColor=F0EDE5)](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-4A7359?style=flat-square&labelColor=F0EDE5)](docs/INSTALL.md)
 [![Kotlin & Compose](https://img.shields.io/badge/Kotlin_2.0-Jetpack_Compose-2B4C3F?style=flat-square&labelColor=F0EDE5)](docs/ARCHITECTURE.md)
 [![Offline Only](https://img.shields.io/badge/Network-None_(Offline)-767168?style=flat-square&labelColor=F0EDE5)](SECURITY.md)
@@ -21,7 +21,7 @@
 
 <br/>
 
-[Download Preview](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview) ·
+[Download Preview](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview) ·
 [Workflow](#record-import--audit-every-transaction) ·
 [Dual Themes](#warm-paper--deep-ink-themes) ·
 [Invariants](#accounting-invariants--privacy) ·
@@ -142,7 +142,7 @@ Read the full specification in [Architecture Notes](docs/ARCHITECTURE.md).
 
 ### 1. Install Preview APK
 
-Download `Mochi-v3.0.0-debug.apk` (Android **8.0 / API 26+**) and verify its SHA-256 checksum against `SHA256SUMS.txt` on the [v3.0.0-preview Release](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview) page. See [Install Guide](docs/INSTALL.md) for migration notes.
+Download `Mochi-v3.0.0-debug.apk` (Android **8.0 / API 26+**) and verify its SHA-256 checksum against `SHA256SUMS.txt` on the [v3.0.0-preview Release](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview) page. See [Install Guide](docs/INSTALL.md) for migration notes.
 
 ### 2. Build from Source
 

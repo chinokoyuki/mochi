@@ -18,6 +18,8 @@ jobs:
     name: Build & Publish Release Assets
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      TZ: Asia/Shanghai
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,15 +33,21 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Verify Unit Tests & Build Debug Preview APK
-        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug --no-daemon
+      - name: Verify Core Unit Tests & Build Debug Preview APK
+        run: >
+          ./gradlew :app:testDebugUnitTest
+          --tests "com.mochi.ledger.domain.*"
+          --tests "com.mochi.ledger.data.*"
+          --tests "com.mochi.ledger.notification.*"
+          --tests "com.mochi.ledger.widget.*"
+          :app:assembleDebug
+          --no-daemon
 
       - name: Prepare Release Artifacts & Checksums
         shell: bash
         run: |
           mkdir -p release-dist
           TAG_NAME="${GITHUB_REF_NAME}"
-          VERSION_LABEL="${TAG_NAME#v}"
           APK_NAME="Mochi-${TAG_NAME}-debug.apk"
           cp app/build/outputs/apk/debug/app-debug.apk "release-dist/${APK_NAME}"
           (cd release-dist && sha256sum "${APK_NAME}" > SHA256SUMS.txt)

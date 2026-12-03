@@ -22,4 +22,4 @@ macOS 或 Linux 可用 `shasum -a 256 Mochi-v3.0.0-debug.apk`。
 
 安装完成后，参阅[记账、导入与备份说明](USAGE.md)。打算自行编译时，参阅[开发指南](DEVELOPMENT.md)。
 
-[preview]: https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview
+[preview]: https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview

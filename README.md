@@ -12,8 +12,8 @@
 
 <br/>
 
-[![Android CI](https://img.shields.io/github/actions/workflow/status/zerolyx/mochi-android/ci.yml?branch=main&style=flat-square&label=CI&color=2B4C3F&labelColor=F0EDE5)](https://github.com/zerolyx/mochi-android/actions/workflows/ci.yml)
-[![Preview Release](https://img.shields.io/github/v/release/zerolyx/mochi-android?include_prereleases&style=flat-square&label=%E9%A2%84%E8%A7%88%E7%89%88&color=4A7359&labelColor=F0EDE5)](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview)
+[![Android CI](https://img.shields.io/github/actions/workflow/status/zerolyx/mochi/ci.yml?branch=main&style=flat-square&label=CI&color=2B4C3F&labelColor=F0EDE5)](https://github.com/zerolyx/mochi/actions/workflows/ci.yml)
+[![Preview Release](https://img.shields.io/github/v/release/zerolyx/mochi?include_prereleases&style=flat-square&label=%E9%A2%84%E8%A7%88%E7%89%88&color=4A7359&labelColor=F0EDE5)](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-4A7359?style=flat-square&labelColor=F0EDE5)](docs/INSTALL.md)
 [![Kotlin & Compose](https://img.shields.io/badge/Kotlin_2.0-Jetpack_Compose-2B4C3F?style=flat-square&labelColor=F0EDE5)](docs/ARCHITECTURE.md)
 [![Offline Only](https://img.shields.io/badge/%E7%BD%91%E7%BB%9C%E6%9D%83%E9%99%90-%E6%97%A0_(Offline)-767168?style=flat-square&labelColor=F0EDE5)](SECURITY.md)
@@ -21,7 +21,7 @@
 
 <br/>
 
-[下载预览版](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview) ·
+[下载预览版](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview) ·
 [核心体验](#从记一笔到可回查的支出复盘) ·
 [双主题美学](#柔光暖纸与深夜深墨) ·
 [财务铁律](#财务铁律与隐私边界) ·
@@ -150,7 +150,7 @@ Mochi 的每一笔写入都在单个 Room 事务内完成，关键规则由 JVM 
 
 ### 1. 安装调试预览版
 
-前往 [v3.0.0-preview 发布页](https://github.com/zerolyx/mochi-android/releases/tag/v3.0.0-preview) 下载 `Mochi-v3.0.0-debug.apk`（支持 **Android 8.0 / API 26** 及以上），并结合同页 `SHA256SUMS.txt` 校验文件完整性。详细安装与跨版本数据迁移步骤见 [安装指南](docs/INSTALL.md)。
+前往 [v3.0.0-preview 发布页](https://github.com/zerolyx/mochi/releases/tag/v3.0.0-preview) 下载 `Mochi-v3.0.0-debug.apk`（支持 **Android 8.0 / API 26** 及以上），并结合同页 `SHA256SUMS.txt` 校验文件完整性。详细安装与跨版本数据迁移步骤见 [安装指南](docs/INSTALL.md)。
 
 ### 2. 从源码构建
 
